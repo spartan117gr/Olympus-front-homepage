@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(-212px * 16)); }
+}
+.network-scroll-container {
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+}
+.network-scroll-content {
+  
+  animation: scroll 40s linear infinite;
+}
+.network-scroll-content:hover {
+  animation-play-state: paused;
+}
